@@ -4,6 +4,17 @@ Tous les changements notables du projet sont documentés dans ce fichier.
 
 ---
 
+## [2026-11-29]
+
+### Ajouté
+- Partenaires : **Loop Sessions Toulouse**, collectif et association de beatmakers (liens HelloAsso, Instagram, SoundCloud).
+- Partenaires : témoignage d'Arnold Oswald pour l'**Eurêkafé**.
+
+### Modifié
+- Partenaires : présentation de **Music Action** mise à jour (formation, services, location, réparation) et témoignage de Guillaume Saint-Etienne affiché.
+
+---
+
 ## [2026-11-25]
 
 ### Ajouté

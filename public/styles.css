@@ -1827,6 +1827,21 @@ a:focus-visible {
     transform: translateX(4px);
 }
 
+.partenaire-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    margin-top: auto;
+}
+
+.partenaire-links .partenaire-link {
+    text-decoration: none;
+}
+
+.partenaire-card .partenaire-links .partenaire-link:hover {
+    text-decoration: underline;
+}
+
 @media (max-width: 768px) {
     .partenaires-grid {
         grid-template-columns: 1fr;
