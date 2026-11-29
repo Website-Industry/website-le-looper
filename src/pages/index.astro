@@ -8,7 +8,7 @@ const allAgendaEvents = [
   { date: '2026-02-22', dateLabel: 'Dimanche 22 février 2026', title: 'Atelier "Horizon Live Coding #2"', time: '14h - 16h', desc: 'Découverte de Strudel.cc', location: '📍 <a href="https://eurekafe.fr/" target="_blank" rel="noopener noreferrer" class="event-location-link">Eurêkafé</a>, 5 Impasse Colombette, Toulouse', links: [{ href: '/horizon-live-coding.html', text: 'Découvrir le format →', secondary: true }, { href: 'https://luma.com/b3xenym8', text: 'Plus d\'info →' }] },
   { date: '2026-03-08', dateLabel: 'Dimanche 8 mars 2026', title: 'Atelier "Horizon Live Coding #3"', time: '14h - 16h', desc: 'Session de pratique collective de live coding', location: '📍 <a href="https://eurekafe.fr/" target="_blank" rel="noopener noreferrer" class="event-location-link">Eurêkafé</a>, 5 Impasse Colombette, Toulouse', links: [{ href: '/horizon-live-coding.html', text: 'Découvrir le format →', secondary: true }, { href: 'https://luma.com/0m6imtz6', text: 'Plus d\'info →' }] },
   { date: '2026-04-19', dateLabel: 'Dimanche 19 avril 2026', title: 'Atelier "Horizon Live Coding #4"', time: '14h - 16h', desc: 'Session de pratique collective de live coding', location: '📍 <a href="https://eurekafe.fr/" target="_blank" rel="noopener noreferrer" class="event-location-link">Eurêkafé</a>, 5 Impasse Colombette, Toulouse', links: [{ href: '/horizon-live-coding.html', text: 'Découvrir le format →', secondary: true }, { href: 'https://luma.com/73hllnf6', text: 'Plus d\'info →' }] },
-  { date: '2026-11-28', dateLabel: 'Samedi 28 novembre 2026', title: 'Initiation live coding Strudel aux Loop Sessions Worldwide', time: '10h - 12h', desc: 'Le Looper aux Loop Sessions Worldwide, « l\'événement du beatmaking » : faire groover des samples avec quelques lignes de code, et mettre les mains dedans. Gratuit, entrée libre à tout moment.', location: '📍 Bibliothèque d\'Étude et du Patrimoine, 1 rue de Périgord, Toulouse', links: [{ href: 'https://live-coding-strudel.vercel.app', text: 'Découvrir l\'atelier →' }] },
+  { date: '2026-11-28', dateLabel: 'Samedi 28 novembre 2026', title: 'Initiation live coding Strudel aux Loop Sessions Worldwide', time: '10h - 12h', desc: 'Le Looper aux Loop Sessions Worldwide, « l\'événement du beatmaking » : faire groover des samples avec quelques lignes de code, et mettre les mains dedans. Gratuit, entrée libre à tout moment.', location: '📍 Bibliothèque d\'Étude et du Patrimoine, 1 rue de Périgord, Toulouse', links: [{ href: 'https://www.helloasso.com/associations/loop-sessions-toulouse/evenements/loop-sessions-edition-worldwide-2026-1', text: 'Voir l\'événement →' }, { href: 'https://live-coding-strudel.vercel.app', text: 'Contenu de l\'atelier →', secondary: true }] },
   { date: null, dateLabel: 'En discussion', title: 'Écoute collective d\'albums', desc: 'Session d\'écoute collective pour découvrir et partager des albums. Format et date à définir.', links: [{ href: '#impliquer', text: 'Ça m\'intéresse ! →' }] },
   { date: null, dateLabel: 'En discussion', title: 'Workflow #2', paragraphs: ['Deuxième session de la série Workflow. Thème et date à venir.', 'Vous souhaitez proposer un contenu ? Partagez votre process musical, vos compos, votre univers… Contactez-nous via Discord pour proposer votre intervention !'], links: [{ href: '/workflow.html', text: 'Découvrir le format →', secondary: true }, { href: '#impliquer', text: 'Ça m\'intéresse ! →' }] },
   { date: '2026-01-18', dateLabel: 'Dimanche 18 janvier 2026', title: 'Atelier "Horizon Live Coding #1"', time: '13h - 15h', desc: 'Découverte de Strudel.cc', location: '📍 <a href="https://eurekafe.fr/" target="_blank" rel="noopener noreferrer" class="event-location-link">Eurêkafé</a>, 5 Impasse Colombette, Toulouse', links: [{ href: '/horizon-live-coding.html', text: 'Découvrir le format →', secondary: true }, { href: 'https://tour-de-controle.notion.site/D-couverte-de-struddel-cc-2102974a82658071a542d2c0dbd6d6f6', text: 'En savoir plus →' }] },
@@ -219,8 +219,8 @@ const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart
           ))}
         </div>
 
-        <div class="archive-section">
-          <h3 class="archive-section-title">Archives</h3>
+        <details class="archive-section">
+          <summary class="archive-section-title">Archives</summary>
           <div class="archive-list">
             {archivedEvents.map((event) => (
               <div class="archive-item" data-date={event.date} hidden={!isPast(event)}>
@@ -250,7 +250,7 @@ const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart
               </div>
             ))}
           </div>
-        </div>
+        </details>
 
         <script is:inline>
           (function () {

@@ -1078,6 +1078,28 @@ a:focus-visible {
     margin-bottom: var(--spacing-lg);
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.archive-section-title::-webkit-details-marker {
+    display: none;
+}
+
+.archive-section-title::before {
+    content: '▸';
+    transition: var(--transition);
+}
+
+.archive-section[open] > .archive-section-title::before {
+    transform: rotate(90deg);
+}
+
+.archive-section:not([open]) > .archive-section-title {
+    margin-bottom: 0;
 }
 
 .archive-list {
@@ -1749,8 +1771,8 @@ a:focus-visible {
    ============================================ */
 .partenaires-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--spacing-xl);
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
     margin-top: var(--spacing-xl);
 }
 
@@ -1758,7 +1780,7 @@ a:focus-visible {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.95) 100%);
     border: 2px solid var(--color-border);
     border-radius: var(--border-radius-lg);
-    padding: var(--spacing-xl);
+    padding: var(--spacing-lg);
     text-decoration: none;
     color: var(--color-text);
     transition: var(--transition);
@@ -1803,7 +1825,7 @@ a:focus-visible {
 }
 
 .partenaire-logo {
-    height: 56px;
+    height: 44px;
     width: auto;
     max-width: 180px;
     object-fit: contain;
@@ -1816,7 +1838,7 @@ a:focus-visible {
 }
 
 .partenaire-content h3 {
-    font-size: var(--font-size-2xl);
+    font-size: var(--font-size-xl);
     margin-bottom: var(--spacing-sm);
     color: var(--color-primary);
 }
@@ -1853,6 +1875,12 @@ a:focus-visible {
 
 .partenaire-card .partenaire-links .partenaire-link:hover {
     text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+    .partenaires-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 768px) {

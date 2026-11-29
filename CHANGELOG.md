@@ -9,9 +9,13 @@ Tous les changements notables du projet sont documentés dans ce fichier.
 ### Ajouté
 - Partenaires : **Loop Sessions Toulouse**, collectif et association de beatmakers (liens HelloAsso, Instagram, SoundCloud).
 - Partenaires : témoignage d'Arnold Oswald pour l'**Eurêkafé**.
+- Partenaires : logos des structures.
+- Agenda : lien vers l'événement HelloAsso des **Loop Sessions Worldwide**, en plus du contenu de l'atelier.
 
 ### Modifié
 - Partenaires : présentation de **Music Action** mise à jour (formation, services, location, réparation) et témoignage de Guillaume Saint-Etienne affiché.
+- Partenaires : cartes plus compactes, grille de 3 colonnes.
+- Agenda : archives repliées par défaut.
 
 ---
 
