@@ -328,21 +328,24 @@ const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart
     <div class="container">
       <h2 id="partenaires-title" class="section-title">Partenaires</h2>
       <div class="partenaires-grid">
-        <a href="https://www.sawup.fr/" target="_blank" rel="noopener noreferrer" class="partenaire-card">
+        <div class="partenaire-card">
           <div class="partenaire-content">
-            <img src="https://cdn.prod.website-files.com/64d4aac70c40835936f7e71d/66bb47b6b1bad9407bd9d267_Sombre.avif" alt="Logo SawUp" class="partenaire-logo" loading="lazy" />
-            <h3>SawUp</h3>
-            <p>Formation à distance en production musicale. Cours e-learning, abonnements et formations professionnelles pour progresser en home studio.</p>
-            <span class="partenaire-link">Découvrir SawUp →</span>
-          </div>
-          <div class="partenaire-temoignage">
-            <img src="/img/people/xavier-collet.jpg" alt="Photo de Xavier Collet" class="temoignage-photo" loading="lazy" />
-            <div class="temoignage-content">
-              <p class="temoignage-citation">"Nous croyons que l'apprentissage en ligne permet de démocratiser l'accès à la production musicale, et que les initiatives locales comme Le Looper complètent parfaitement cette approche."</p>
-              <p class="temoignage-auteur">— Xavier Collet, SawUp</p>
+            <img src="https://cdn.helloasso.com/img/logos/croppedimage-84613a13702944f3a41d4dddcb592f1d.png" alt="Logo Loop Sessions Toulouse" class="partenaire-logo" loading="lazy" />
+            <h3>Loop Sessions Toulouse</h3>
+            <p>Association et collectif de beatmakers toulousains. Sessions de production autour d'un même sample, ateliers, parcours pédagogiques et concerts pour faire vivre la création musicale numérique.</p>
+            <div class="partenaire-links">
+              <a href="https://www.helloasso.com/associations/loop-sessions-toulouse" target="_blank" rel="noopener noreferrer" class="partenaire-link">HelloAsso →</a>
+              <a href="https://www.instagram.com/loopsessionstoulouse/" target="_blank" rel="noopener noreferrer" class="partenaire-link">Instagram →</a>
+              <a href="https://soundcloud.com/loopsessionstoulouse" target="_blank" rel="noopener noreferrer" class="partenaire-link">SoundCloud →</a>
             </div>
           </div>
-        </a>
+          <div class="partenaire-temoignage">
+            <div class="temoignage-content">
+              <p class="temoignage-citation">"Les Loop Sessions et Le Looper partagent la même envie : ouvrir la création musicale à tout le monde et faire se rencontrer celles et ceux qui la pratiquent à Toulouse."</p>
+              <p class="temoignage-auteur">— Clément Chabridon, Loop Sessions Toulouse</p>
+            </div>
+          </div>
+        </div>
 
         <a href="https://music-action.com/" target="_blank" rel="noopener noreferrer" class="partenaire-card">
           <div class="partenaire-content">
@@ -360,18 +363,18 @@ const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart
           </div>
         </a>
 
-        <a href="https://eurekafe.fr/" target="_blank" rel="noopener noreferrer" class="partenaire-card">
+        <a href="https://www.sawup.fr/" target="_blank" rel="noopener noreferrer" class="partenaire-card">
           <div class="partenaire-content">
-            <img src="https://i0.wp.com/eurekafe.fr/wp-content/uploads/2022/07/cropped-logo-eurekafe-matrix-rond.png?fit=270%2C270&ssl=1" alt="Logo Eurêkafé" class="partenaire-logo" loading="lazy" />
-            <h3>Eurêkafé</h3>
-            <p>Café culturel scientifique et coworking à Toulouse. Un lieu convivial et participatif de diffusion des savoirs, avec des espaces pour travailler, échanger et organiser des événements.</p>
-            <span class="partenaire-link">Découvrir l'Eurêkafé →</span>
+            <img src="https://cdn.prod.website-files.com/64d4aac70c40835936f7e71d/66bb47b6b1bad9407bd9d267_Sombre.avif" alt="Logo SawUp" class="partenaire-logo" loading="lazy" />
+            <h3>SawUp</h3>
+            <p>Formation à distance en production musicale. Cours e-learning, abonnements et formations professionnelles pour progresser en home studio.</p>
+            <span class="partenaire-link">Découvrir SawUp →</span>
           </div>
           <div class="partenaire-temoignage">
-            <img src="/img/people/arnold-oswald.jpg" alt="Photo d'Arnold Oswald" class="temoignage-photo" loading="lazy" />
+            <img src="/img/people/xavier-collet.jpg" alt="Photo de Xavier Collet" class="temoignage-photo" loading="lazy" />
             <div class="temoignage-content">
-              <p class="temoignage-citation">"Depuis sa création, l'Eurêkafé est un lieu convivial de diffusion de la culture scientifique, mais aussi un espace de mélange entre l'artistique et le technique !"</p>
-              <p class="temoignage-auteur">— Arnold Oswald, Eurêkafé</p>
+              <p class="temoignage-citation">"Nous croyons que l'apprentissage en ligne permet de démocratiser l'accès à la production musicale, et que les initiatives locales comme Le Looper complètent parfaitement cette approche."</p>
+              <p class="temoignage-auteur">— Xavier Collet, SawUp</p>
             </div>
           </div>
         </a>
@@ -392,24 +395,21 @@ const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart
           </div>
         </a>
 
-        <div class="partenaire-card">
+        <a href="https://eurekafe.fr/" target="_blank" rel="noopener noreferrer" class="partenaire-card">
           <div class="partenaire-content">
-            <img src="https://cdn.helloasso.com/img/logos/croppedimage-84613a13702944f3a41d4dddcb592f1d.png" alt="Logo Loop Sessions Toulouse" class="partenaire-logo" loading="lazy" />
-            <h3>Loop Sessions Toulouse</h3>
-            <p>Association et collectif de beatmakers toulousains. Sessions de production autour d'un même sample, ateliers, parcours pédagogiques et concerts pour faire vivre la création musicale numérique.</p>
-            <div class="partenaire-links">
-              <a href="https://www.helloasso.com/associations/loop-sessions-toulouse" target="_blank" rel="noopener noreferrer" class="partenaire-link">HelloAsso →</a>
-              <a href="https://www.instagram.com/loopsessionstoulouse/" target="_blank" rel="noopener noreferrer" class="partenaire-link">Instagram →</a>
-              <a href="https://soundcloud.com/loopsessionstoulouse" target="_blank" rel="noopener noreferrer" class="partenaire-link">SoundCloud →</a>
-            </div>
+            <img src="https://i0.wp.com/eurekafe.fr/wp-content/uploads/2022/07/cropped-logo-eurekafe-matrix-rond.png?fit=270%2C270&ssl=1" alt="Logo Eurêkafé" class="partenaire-logo" loading="lazy" />
+            <h3>Eurêkafé</h3>
+            <p>Café culturel scientifique et coworking à Toulouse. Un lieu convivial et participatif de diffusion des savoirs, avec des espaces pour travailler, échanger et organiser des événements.</p>
+            <span class="partenaire-link">Découvrir l'Eurêkafé →</span>
           </div>
           <div class="partenaire-temoignage">
+            <img src="/img/people/arnold-oswald.jpg" alt="Photo d'Arnold Oswald" class="temoignage-photo" loading="lazy" />
             <div class="temoignage-content">
-              <p class="temoignage-citation">"Les Loop Sessions et Le Looper partagent la même envie : ouvrir la création musicale à tout le monde et faire se rencontrer celles et ceux qui la pratiquent à Toulouse."</p>
-              <p class="temoignage-auteur">— Clément Chabridon, Loop Sessions Toulouse</p>
+              <p class="temoignage-citation">"Depuis sa création, l'Eurêkafé est un lieu convivial de diffusion de la culture scientifique, mais aussi un espace de mélange entre l'artistique et le technique !"</p>
+              <p class="temoignage-auteur">— Arnold Oswald, Eurêkafé</p>
             </div>
           </div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
