@@ -1802,6 +1802,14 @@ a:focus-visible {
     gap: var(--spacing-md);
 }
 
+.partenaire-logo {
+    height: 56px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    align-self: flex-start;
+}
+
 .partenaire-content h3 {
     font-size: var(--font-size-2xl);
     margin-bottom: var(--spacing-sm);
